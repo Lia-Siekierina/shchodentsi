@@ -1,0 +1,6 @@
+/* Тимчасові стилі. Точні візьмемо з макету */
+.list { display: grid; gap: 32px; padding: 0 20px; list-style: none; }
+.card { text-align: center; }
+.photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; }
+@media (min-width: 768px) { .list { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1440px) { .list { grid-template-columns: repeat(4, 1fr); } }
